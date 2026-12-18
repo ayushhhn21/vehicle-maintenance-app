@@ -2,7 +2,7 @@
 
 A mobile app built with React Native (Expo) that helps vehicle owners track service history and predicts when each component will need maintenance, using a rule-based engine. No ML service or backend is required, and all data is stored on the device.
 
-College project: Vehicle Predictive Maintenance
+React Native project: Vehicle Predictive Maintenance
 
 ✨ Features
 Garage management: add, view, edit and delete multiple vehicles
@@ -44,8 +44,8 @@ The Expo Go app on your phone (Android / iOS), or an Android emulator / iOS simu
 Installation
 bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>/VehicleMaintenance
+git clone (https://github.com/ayushhhn21/vehicle-maintenance-app.git).git
+cd <vehicle-maintenance-app>/VehicleMaintenance
 
 # 2. Install dependencies
 npm install
