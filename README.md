@@ -106,6 +106,9 @@ Export service history as PDF or CSV
 Photo attachments for receipts
 📄 License
 
+Screenshots : 
+![image alt] ()
+
 This project is for educational purposes.
 
 👤 Author
