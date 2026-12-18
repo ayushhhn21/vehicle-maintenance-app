@@ -7,7 +7,7 @@ College project: Vehicle Predictive Maintenance
 ✨ Features
 Garage management: add, view, edit and delete multiple vehicles
 Service history: log, edit and delete service records (type, date, odometer, cost, garage, notes)
-Predictive maintenance: predicted due date and remaining life for 8 key components
+Coming Soon : Predictive maintenance, predicted due date and remaining life for 8 key components
 Health dashboard: overall health score per vehicle and a status for each component (Healthy / Due soon / Overdue)
 Smart usage tracking: daily distance is calculated from your odometer readings
 Driving-condition adjustment: city and severe driving shorten service intervals
@@ -106,8 +106,8 @@ Export service history as PDF or CSV
 Photo attachments for receipts
 📄 License
 
-This project is for educational purposes. Add a license of your choice (for example MIT) if you plan to share it publicly.
+This project is for educational purposes.
 
 👤 Author
 
-Your Name GitHub: @your-username
+Your Name GitHub: @ayushhhn21
