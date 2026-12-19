@@ -118,11 +118,11 @@ Login Screen :
 
 Vehicle Dashboard  :
 
-![image alt](Vehicle_Dashboard2.jpeg)
+ <img src="Vehicle_Dashboard2.jpeg" alt="Home Screen" width = "50%" Height = "50%">
 
 Health Screen : 
 
-![image alt](Health-screen.jpeg) -->
+ <img src="Health-screen.jpeg" alt="Home Screen" width = "50%" Height = "50%">
 
 This project is for educational purposes.
 
