@@ -108,15 +108,21 @@ Photo attachments for receipts
 
 Screenshots : 
 Login Screen :
-![image alt] (https://github.com/ayushhhn21/vehicle-maintenance-app/blob/4a02d77c4561de559e48a0cb1e6fcb64757f8419/Login-Screen.jpeg)
-Home Screen :
-![image alt] (https://github.com/ayushhhn21/vehicle-maintenance-app/blob/365587fb953be581ef603e24244874c5e9146cda/Home-screen.jpeg)
-Vehicle dashboard 1 :
-![image alt] (https://github.com/ayushhhn21/vehicle-maintenance-app/blob/e6b1f73a01ab1a6edea6c06da9538e66cd054fef/Vehicle_Dashboard.jpeg)
-Vehicle Dashboard 2 :
-![image alt] (https://github.com/ayushhhn21/vehicle-maintenance-app/blob/e6b1f73a01ab1a6edea6c06da9538e66cd054fef/Vehicle_Dashboard2.jpeg)
+
+<img src="Login-Screen.jpeg" alt ="Login Screen" width = "50%" Height = "50%" >
+
+ Home Screen : 
+ 
+ <img src="Home-screen.jpeg" alt="Home Screen" width = "50%" Height = "50%">
+
+
+Vehicle Dashboard  :
+
+![image alt](Vehicle_Dashboard2.jpeg)
+
 Health Screen : 
-![image alt] (https://github.com/ayushhhn21/vehicle-maintenance-app/blob/e6b1f73a01ab1a6edea6c06da9538e66cd054fef/Health-screen.jpeg)
+
+![image alt](Health-screen.jpeg) -->
 
 This project is for educational purposes.
 
